@@ -1,0 +1,11 @@
+{
+  "name": "LumineX",
+  "symbol": "LMX",
+  "decimals": 18,
+  "description": "LumineX es un token en Binance Smart Chain que busca revolucionar DeFi.",
+  "website": "https://luminextoken.io",
+  "explorer": "https://bscscan.com/token/0x361Ab42251cfB39f8756cabBEcf7F7d05a0104AD",
+  "type": "BEP20",
+  "status": "active",
+  "id": "0x361Ab42251cfB39f8756cabBEcf7F7d05a0104AD"
+}
